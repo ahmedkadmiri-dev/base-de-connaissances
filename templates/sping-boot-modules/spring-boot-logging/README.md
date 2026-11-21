@@ -32,6 +32,7 @@ logging:
   aspect:
     controller:
       enabled: true
+      level: INFO
       include-request-body: true
       include-response-body: true
       include-headers: false
@@ -39,16 +40,25 @@ logging:
 
     service:
       enabled: true
+      level: DEBUG
       include-parameters: true
       include-result: true
       max-value-length: 2000
 
     repository:
       enabled: true
+      level: DEBUG
       include-parameters: true
       include-result: true
       max-value-length: 1000
 ```
+
+Les niveaux de journalisation sont paramétrables indépendamment pour chaque couche :
+- **Controller** : `INFO` par défaut.
+- **Service** : `DEBUG` par défaut.
+- **Repository** : `DEBUG` par défaut.
+
+Les niveaux disponibles sont `TRACE`, `DEBUG`, `INFO`, `WARN` et `ERROR`.
 
 ## Activation
 

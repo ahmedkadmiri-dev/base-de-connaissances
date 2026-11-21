@@ -13,10 +13,10 @@
 		<relativePath/>
 	</parent>
 
-	<artifactId>testing-poc</artifactId>
+	<artifactId>spring-boot-starter</artifactId>
 	<version>1.0.0</version>
-	<name>testing-poc</name>
-	<description>Testing POC</description>
+	<name></name>
+	<description></description>
 
 	<dependencies>
 
@@ -97,7 +97,7 @@
 		<dependency>
 			<groupId>com.example</groupId>
 			<artifactId>spring-boot-logging</artifactId>
-			<version>1.1.2</version>
+			<version>1.1.4</version>
 		</dependency>
 
 		<dependency>
@@ -121,7 +121,7 @@
 		<dependency>
 			<groupId>com.example</groupId>
 			<artifactId>spring-boot-audit</artifactId>
-			<version>1.1.2</version>
+			<version>1.1.4</version>
 		</dependency>
 	</dependencies>
 

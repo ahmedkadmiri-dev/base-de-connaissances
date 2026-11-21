@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0
+         https://maven.apache.org/xsd/maven-4.0.0.xsd">
+
+  <modelVersion>4.0.0</modelVersion>
+
+  <!-- Parent artefact pom -->
+  <parent>
+    <groupId>com.example</groupId>
+    <artifactId>spring-boot-parent</artifactId>
+    <version>1.1.0</version>
+    <relativePath/>
+  </parent>
+
+  <artifactId>spring-boot-observability</artifactId>
+  <version>1.0.0</version>
+  <packaging>jar</packaging>
+
+  <name>Spring Boot Observability</name>
+  <description>Module d'observabilité pour les applications Spring Boot, intégrant le distributed tracing, la collecte des métriques, le monitoring et les health checks.</description>
+
+  <dependencies>
+    <!-- OpenTelemetry + Micrometer Tracing + OTLP -->
+    <dependency>
+      <groupId>org.springframework.boot</groupId>
+      <artifactId>spring-boot-starter-opentelemetry</artifactId>
+    </dependency>
+    <!-- Health, Metrics et Monitoring -->
+    <dependency>
+      <groupId>org.springframework.boot</groupId>
+      <artifactId>spring-boot-starter-actuator</artifactId>
+    </dependency>
+    <!-- Lombok -->
+    <dependency>
+      <groupId>org.projectlombok</groupId>
+      <artifactId>lombok</artifactId>
+      <optional>true</optional>
+    </dependency>
+  </dependencies>
+
+</project>

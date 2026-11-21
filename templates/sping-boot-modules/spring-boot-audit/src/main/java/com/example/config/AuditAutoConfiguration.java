@@ -1,5 +1,7 @@
 package com.example.config;
 
+import com.example.properties.AuditProperties;
+import com.example.properties.PayloadProperties;
 import com.example.providers.AuditContextProvider;
 import com.fasterxml.jackson.databind.ObjectMapper;
 import com.fasterxml.jackson.databind.SerializationFeature;
@@ -10,10 +12,15 @@ import jakarta.servlet.http.HttpServletRequest;
 import org.springframework.beans.factory.ObjectProvider;
 import org.springframework.boot.autoconfigure.AutoConfiguration;
 import org.springframework.boot.autoconfigure.condition.ConditionalOnMissingBean;
+import org.springframework.boot.context.properties.EnableConfigurationProperties;
 import org.springframework.context.annotation.Bean;
 import org.springframework.beans.factory.annotation.Value;
 
 @AutoConfiguration
+@EnableConfigurationProperties({
+        AuditProperties.class,
+        PayloadProperties.class
+})
 public class AuditAutoConfiguration {
 
     @Bean
@@ -28,14 +35,5 @@ public class AuditAutoConfiguration {
                 tracerProvider.getIfAvailable(),
                 requestProvider
         );
-    }
-
-    @Bean
-    @ConditionalOnMissingBean(ObjectMapper.class)
-    public ObjectMapper objectMapper() {
-        return JsonMapper.builder()
-                .addModule(new JavaTimeModule())
-                .disable(SerializationFeature.WRITE_DATES_AS_TIMESTAMPS)
-                .build();
     }
 }
