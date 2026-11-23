@@ -1,6 +1,7 @@
 
-package com.example.config;
+package com.example.utils;
 
+import com.example.annotations.ApiSecured;
 import com.example.model.ErrorResponse;
 import io.swagger.v3.oas.models.Operation;
 import io.swagger.v3.oas.models.media.Content;
@@ -11,7 +12,6 @@ import io.swagger.v3.oas.models.responses.ApiResponses;
 import org.springdoc.core.customizers.OperationCustomizer;
 import org.springframework.core.annotation.AnnotatedElementUtils;
 import org.springframework.web.method.HandlerMethod;
-
 import java.util.Arrays;
 
 public class OpenApiOperationCustomizer implements OperationCustomizer {

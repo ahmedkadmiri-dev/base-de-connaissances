@@ -1,6 +1,8 @@
 package com.example.config;
 
 import com.example.model.ErrorResponse;
+import com.example.properties.OpenApiProperties;
+import com.example.utils.OpenApiOperationCustomizer;
 import io.swagger.v3.core.converter.ModelConverters;
 import io.swagger.v3.oas.models.Components;
 import io.swagger.v3.oas.models.OpenAPI;
