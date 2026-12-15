@@ -1,167 +1,199 @@
-# Kubernetes
+# Maven
 
 ## 1. Définition
 
-**Kubernetes (K8s)** est une plateforme open source d'orchestration de conteneurs permettant d'automatiser leur déploiement, leur exécution, leur mise à l'échelle et leur supervision sur un ensemble de machines.
+**Apache Maven** est un outil de gestion de projet et d'automatisation du build Java.
 
-Contrairement à Docker Compose, qui gère principalement des environnements multi-conteneurs, Kubernetes orchestre des conteneurs sur plusieurs machines (Cluster).
+Il permet de :
+- Gérer les dépendances du projet.
+- Compiler le code source.
+- Exécuter les tests.
+- Construire les artefacts (JAR, WAR).
+- Publier les artefacts dans un repository.
 
-## 2. Architecture Kubernetes
+Maven repose sur une configuration déclarative centralisée dans le fichier `pom.xml` (Project Object Model).
 
-Un Cluster Kubernetes est composé de deux catégories de nœuds :
-
-### Control Plane (Master)
-
-Responsable de la gestion et de l'orchestration du cluster.
-
-- **API Server** : point d'entrée de communication avec le cluster.
-- **Scheduler** : sélectionne le Worker Node sur lequel un Pod sera exécuté.
-- **Controller Manager** : surveille l'état du cluster et veille à ce que l'état réel corresponde à l'état souhaité.
-- **etcd** : base de données distribuée stockant l'état et la configuration du cluster.
-
-### Worker Node
-
-Machine sur laquelle les applications sont exécutées.
-
-- **Kubelet** : agent qui communique avec le Control Plane et garantit l'exécution des Pods.
-- **Container Runtime** : exécute les conteneurs (containerd, CRI-O).
-- **Kube-proxy** : participe à la gestion des communications réseau et des Services Kubernetes.
-
-## 3. Concepts essentiels
+## 2. Concepts essentiels
 
 | Concept | Définition |
 |---|---|
-| Cluster | Ensemble des machines Kubernetes. |
-| Node | Machine physique ou virtuelle du cluster. |
-| Pod | Plus petite unité déployable, contenant un ou plusieurs conteneurs. |
-| Deployment | Définit le nombre de Pods souhaités et gère leurs mises à jour. |
-| ReplicaSet | Garantit le nombre souhaité de Pods. |
-| Service | Fournit un point d'accès réseau stable aux Pods. |
-| Ingress | Gère l'accès HTTP/HTTPS externe aux Services. |
-| ConfigMap | Stocke la configuration non sensible. |
-| Secret | Stocke des données sensibles. |
-| Namespace | Permet de séparer logiquement les ressources du cluster. |
-| PersistentVolume | Ressource de stockage persistante. |
+| POM | Fichier XML décrivant le projet et sa configuration. |
+| Dependency | Bibliothèque externe utilisée par le projet. |
+| Repository | Dépôt de stockage des dépendances et artefacts. |
+| Plugin | Extension exécutant des tâches du build. |
+| Goal | Action exécutée par un plugin. |
+| Lifecycle | Ensemble de phases organisées dans un ordre défini. |
+| Artifact | Livrable généré par Maven (JAR, WAR...). |
+| GroupId | Identifiant du groupe ou de l'organisation. |
+| ArtifactId | Identifiant du projet ou de la bibliothèque. |
+| Version | Version de l'artefact. |
 
-## 4. Mécanisme de déploiement
+## 3. Gestion des dépendances
 
-Kubernetes fonctionne selon le principe de l'état souhaité (*Desired State*).
+Les dépendances sont déclarées dans la section `dependencies` du `pom.xml`.
 
-1. Le développeur définit les ressources dans un fichier YAML.
-2. Le fichier est envoyé au Control Plane via l'API Server.
-3. Le Scheduler sélectionne un Worker Node pour chaque Pod à planifier.
-4. Le Kubelet du Worker Node demande au runtime de démarrer les conteneurs.
-5. Les Controllers surveillent continuellement l'état du cluster et corrigent les écarts.
+### Exemple
 
-## 5. Fichier YAML – Déploiement
-
-Le fichier YAML est un manifeste déclaratif décrivant les ressources Kubernetes à créer et leur configuration.
-
-Il est généralement appliqué depuis une machine disposant de `kubectl` et d'un accès au cluster. Il n'est pas exécuté directement par le Master : l'API Server reçoit et traite les déclarations.
-
-### Exemple : Deployment
-
-```yaml
-apiVersion: apps/v1
-kind: Deployment
-
-metadata:
-  name: moteur-financier
-
-spec:
-  replicas: 2
-
-  selector:
-    matchLabels:
-      app: moteur-financier
-
-  template:
-    metadata:
-      labels:
-        app: moteur-financier
-
-    spec:
-      containers:
-        - name: moteur-financier
-          image: registry.example.com/moteur-financier:1.0
-          ports:
-            - containerPort: 8887
+```xml
+<dependency>
+    <groupId>org.springframework.boot</groupId>
+    <artifactId>spring-boot-starter-web</artifactId>
+    <version>3.3.11</version>
+</dependency>
 ```
 
-**À retenir :**
-- `kind` : type de ressource Kubernetes.
-- `metadata` : identité de la ressource.
-- `replicas` : nombre de Pods souhaités.
-- `image` : image Docker à déployer.
-- `containerPort` : port applicatif du conteneur.
-- `selector` : identifie les Pods gérés par le Deployment.
+### Dependency Scope
 
-Le Scheduler choisit automatiquement le Worker Node. On peut aussi définir des contraintes de placement avec `nodeSelector`, `nodeAffinity` ou `nodeName`.
+Le `scope` définit à quelles étapes une dépendance est disponible.
 
-### Exemple : Service
+| Scope | Compilation | Tests | Exécution | Description |
+|---|---|---|---|---|
+| `compile` | Oui | Oui | Oui | Scope par défaut. |
+| `provided` | Oui | Oui | Non (fourni par l'environnement) | Dépendance fournie à l'exécution par le serveur ou l'environnement. |
+| `runtime` | Non | Oui | Oui | Nécessaire uniquement à l'exécution. |
+| `test` | Non | Oui | Non | Utilisée uniquement pour les tests. |
+| `system` | Oui | Oui | Oui | Dépendance locale avec chemin explicite, déconseillée. |
+| `import` | — | — | — | Permet d'importer un BOM dans `dependencyManagement`. |
 
-Permet d'exposer les Pods via une adresse réseau stable.
+### Dependency Management
 
-```yaml
-apiVersion: v1
-kind: Service
+`dependencyManagement` centralise les versions des dépendances sans les ajouter automatiquement au classpath du projet.
 
-metadata:
-  name: moteur-financier-service
+Il est notamment utilisé pour :
+- Harmoniser les versions.
+- Éviter les répétitions.
+- Importer des BOM (Bill of Materials).
 
-spec:
-  selector:
-    app: moteur-financier
+## 4. Maven Repository
 
-  ports:
-    - port: 80
-      targetPort: 8887
+Un Repository est un dépôt contenant les artefacts Maven.
 
-  type: ClusterIP
+Trois catégories :
+
+- **Local Repository** : cache local situé généralement dans `~/.m2/repository`.
+- **Central Repository** : dépôt public Maven Central.
+- **Remote Repository** : dépôt distant privé ou public (Nexus, Artifactory...).
+
+Lorsqu'une dépendance est demandée, Maven recherche d'abord dans son repository local, puis dans les repositories distants configurés si nécessaire.
+
+## 5. Maven Lifecycle – Phases du Build
+
+Un Lifecycle représente le cycle de vie de construction du projet.
+
+### Phases principales
+
+| Phase | Rôle |
+|---|---|
+| `validate` | Vérifie la validité du projet. |
+| `compile` | Compile le code principal. |
+| `test` | Compile et exécute les tests unitaires. |
+| `package` | Génère le livrable JAR/WAR. |
+| `verify` | Exécute les vérifications supplémentaires. |
+| `install` | Installe l'artefact dans le repository local. |
+| `deploy` | Publie l'artefact dans un repository distant. |
+
+### Comprendre l'enchaînement
+
+Les phases sont exécutées dans l'ordre.
+
+```text
+validate
+   |
+compile
+   |
+test
+   |
+package
+   |
+verify
+   |
+install
+   |
+deploy
 ```
 
-- `ClusterIP` : accès interne au cluster.
-- `NodePort` : exposition via un port des Nodes.
-- `LoadBalancer` : exposition via un répartiteur de charge externe compatible.
+Par exemple, `mvn package` exécute les phases précédentes jusqu'à `package`, et pas uniquement la génération du JAR.
 
-## 6. Commandes Kubernetes essentielles
-
-L'outil en ligne de commande est **kubectl**.
+## 6. Commandes Maven essentielles
 
 | Commande | Rôle |
 |---|---|
-| `kubectl get nodes` | Liste les Workers et le Control Plane. |
-| `kubectl get pods` | Liste les Pods. |
-| `kubectl get deployments` | Liste les Deployments. |
-| `kubectl get services` | Liste les Services. |
-| `kubectl get all` | Liste plusieurs ressources courantes. |
-| `kubectl apply -f deployment.yaml` | Applique un manifeste YAML. |
-| `kubectl delete -f deployment.yaml` | Supprime les ressources définies. |
-| `kubectl describe pod nom` | Affiche les détails d'un Pod. |
-| `kubectl logs nom-pod` | Consulte les logs. |
-| `kubectl exec -it nom-pod -- sh` | Ouvre un terminal dans un Pod. |
-| `kubectl scale deployment nom --replicas=3` | Modifie le nombre de réplicas. |
-| `kubectl get pods -o wide` | Affiche notamment le Worker Node hébergeant chaque Pod. |
+| `mvn clean` | Supprime le répertoire target. |
+| `mvn validate` | Valide le projet. |
+| `mvn compile` | Compile le code principal. |
+| `mvn test` | Compile et exécute les tests. |
+| `mvn package` | Génère le JAR/WAR. |
+| `mvn verify` | Exécute les vérifications jusqu'à verify. |
+| `mvn install` | Installe le livrable dans le repository local. |
+| `mvn deploy` | Publie le livrable dans le repository distant. |
+| `mvn clean install` | Nettoie, construit, teste et installe le livrable localement. |
+| `mvn dependency:tree` | Affiche l'arbre des dépendances. |
+| `mvn dependency:analyze` | Analyse l'utilisation des dépendances. |
+| `mvn help:effective-pom` | Affiche le POM effectif. |
 
-## 7. Docker vs Kubernetes
+### Options utiles
 
-| Docker | Kubernetes |
+```bash
+# Ignorer l'exécution des tests
+mvn package -DskipTests
+
+# Ignorer la compilation ET l'exécution des tests
+mvn package -Dmaven.test.skip=true
+
+# Forcer la mise à jour des dépendances SNAPSHOT
+mvn clean install -U
+
+# Exécuter un profil Maven
+mvn clean package -Pdev
+
+# Exécuter avec davantage de logs
+mvn clean install -X
+```
+
+**Différence importante :**
+- `-DskipTests` : les tests ne sont pas exécutés, mais sont normalement compilés.
+- `-Dmaven.test.skip=true` : la compilation et l'exécution des tests sont ignorées.
+
+## 7. POM – Structure essentielle
+
+| Élément | Responsabilité |
 |---|---|
-| Construit et exécute des conteneurs. | Orchestre les conteneurs. |
-| Dockerfile : construit une image. | YAML : déclare les ressources souhaitées. |
-| Docker Compose : exécution multi-conteneurs. | Deployment, Service, Ingress... |
-| Gestion principalement locale ou sur un Host. | Gestion distribuée sur plusieurs Nodes. |
+| `parent` | Hérite d'une configuration Maven. |
+| `groupId` | Identifie l'organisation. |
+| `artifactId` | Identifie le projet. |
+| `version` | Version du projet. |
+| `properties` | Centralise les propriétés. |
+| `dependencies` | Déclare les dépendances. |
+| `dependencyManagement` | Centralise les versions des dépendances. |
+| `build` | Configure la construction. |
+| `plugins` | Configure les plugins Maven. |
+| `profiles` | Définit des configurations conditionnelles. |
 
-## 8. À retenir
+## 8. Plugins Maven
 
-- **Cluster** : ensemble de machines Kubernetes.
-- **Control Plane** : cerveau du cluster.
-- **Worker Node** : machine exécutant les applications.
-- **Scheduler** : décide où placer les Pods.
-- **Pod** : unité de déploiement.
-- **Deployment** : garantit le nombre de Pods souhaités.
-- **Service** : point d'accès réseau stable.
-- **YAML** : décrit l'état souhaité des ressources.
-- **kubectl** : outil de communication avec le cluster.
+Les plugins exécutent les tâches techniques du cycle de build.
 
-**Principe fondamental :** on déclare dans des fichiers YAML ce que l'on souhaite déployer ; Kubernetes se charge de rapprocher en permanence l'état réel du cluster de cet état souhaité.
+| Plugin | Responsabilité |
+|---|---|
+| `maven-compiler-plugin` | Compilation Java. |
+| `maven-surefire-plugin` | Exécution des tests unitaires. |
+| `maven-failsafe-plugin` | Exécution des tests d'intégration. |
+| `maven-jar-plugin` | Génération des JAR. |
+| `maven-war-plugin` | Génération des WAR. |
+| `maven-clean-plugin` | Nettoyage du répertoire target. |
+| `maven-deploy-plugin` | Publication des artefacts. |
+| `spring-boot-maven-plugin` | Packaging et exécution des applications Spring Boot. |
+
+## 9. À retenir – Vision Tech Lead
+
+- **POM** : décrit le projet et ses règles de construction.
+- **Dependencies** : bibliothèques nécessaires au projet.
+- **Scopes** : déterminent la disponibilité des dépendances selon les phases.
+- **Repositories** : stockent et distribuent les artefacts.
+- **Plugins** : exécutent les tâches techniques.
+- **Lifecycle** : organise les phases de construction.
+- **Artifact** : livrable produit par le build.
+- **Dependency Management** : garantit la cohérence des versions.
+- **Profiles** : permettent d'adapter la configuration selon l'environnement.
+
+**Principe fondamental :** Maven standardise le processus de construction d'un projet Java, de la gestion des dépendances jusqu'à la génération et la distribution de son livrable.
