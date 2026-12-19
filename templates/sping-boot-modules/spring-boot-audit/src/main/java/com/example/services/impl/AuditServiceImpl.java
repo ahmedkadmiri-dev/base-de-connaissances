@@ -10,9 +10,7 @@ import com.example.repositories.AuditEventRepository;
 import com.example.services.AuditService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
-import org.springframework.web.server.PayloadTooLargeException;
 import tools.jackson.databind.ObjectMapper;
-
 import java.nio.charset.StandardCharsets;
 import java.time.Instant;
 
