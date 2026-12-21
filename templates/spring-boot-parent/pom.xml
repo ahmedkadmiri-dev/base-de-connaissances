@@ -6,7 +6,6 @@
 
   <modelVersion>4.0.0</modelVersion>
 
-  <!-- Parent Spring Boot : fournit dependencyManagement + pluginManagement -->
   <parent>
     <groupId>org.springframework.boot</groupId>
     <artifactId>spring-boot-starter-parent</artifactId>
@@ -14,34 +13,35 @@
     <relativePath/>
   </parent>
 
-  <!-- Coordonnées de VOTRE parent -->
   <groupId>com.example</groupId>
   <artifactId>spring-boot-parent</artifactId>
-  <version>1.1.0</version>
+  <version>1.1.2</version>
   <packaging>pom</packaging>
+
   <name>Spring Boot Parent</name>
   <description>
-    Parent Maven commun centralisant les propriétés et les versions des dépendances partagées par les modules Spring Boot.
+    Parent Maven commun centralisant les versions et configurations
+    des dépendances partagées par les modules Spring Boot.
   </description>
 
-  <!-- Propriétés centralisées -->
   <properties>
     <java.version>21</java.version>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+
     <modelmapper.version>3.2.0</modelmapper.version>
     <springdoc.version>3.2.0</springdoc.version>
+    <mapstruct.version>1.6.3</mapstruct.version>
+    <lombok.version>1.18.38</lombok.version>
+    <spring-ai.version>2.0.3</spring-ai.version>
+
+    <maven-compiler-plugin.version>3.15.0</maven-compiler-plugin.version>
+    <lombok-mapstruct-binding.version>0.2.0</lombok-mapstruct-binding.version>
   </properties>
 
-  <!--
-    Gestion centralisée des dépendances.
-    Le BOM de Spring Boot est DÉJÀ importé par spring-boot-starter-parent :
-    l'importer à nouveau ici est redondant, mais sans effet de bord.
-    Les trois dépendances qui suivent n'ont PAS de <version> → elles sont
-    inutiles (Spring Boot les gère déjà) et doivent être supprimées,
-    sinon Maven échouera à la validation du modèle.
-  -->
+  <!-- Gestion centralisée des versions -->
   <dependencyManagement>
     <dependencies>
+
       <dependency>
         <groupId>org.modelmapper</groupId>
         <artifactId>modelmapper</artifactId>
@@ -53,19 +53,73 @@
         <artifactId>springdoc-openapi-starter-webmvc-ui</artifactId>
         <version>${springdoc.version}</version>
       </dependency>
+
+      <dependency>
+        <groupId>org.mapstruct</groupId>
+        <artifactId>mapstruct</artifactId>
+        <version>${mapstruct.version}</version>
+      </dependency>
+
+      <dependency>
+        <groupId>org.projectlombok</groupId>
+        <artifactId>lombok</artifactId>
+        <version>${lombok.version}</version>
+      </dependency>
+
+      <dependency>
+        <groupId>org.springframework.ai</groupId>
+        <artifactId>spring-ai-bom</artifactId>
+        <version>${spring-ai.version}</version>
+        <type>pom</type>
+        <scope>import</scope>
+      </dependency>
+
     </dependencies>
   </dependencyManagement>
 
-  <!-- Configuration des plugins héritée par tous les modules -->
+  <!-- Configuration des plugins -->
   <build>
-    <pluginManagement>
-      <plugins>
-        <plugin>
-          <groupId>org.springframework.boot</groupId>
-          <artifactId>spring-boot-maven-plugin</artifactId>
-        </plugin>
-      </plugins>
-    </pluginManagement>
+    <plugins>
+
+      <!-- MapStruct + Lombok Annotation Processors -->
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-compiler-plugin</artifactId>
+        <version>${maven-compiler-plugin.version}</version>
+
+        <configuration>
+          <release>${java.version}</release>
+
+          <annotationProcessorPaths>
+
+            <path>
+              <groupId>org.mapstruct</groupId>
+              <artifactId>mapstruct-processor</artifactId>
+              <version>${mapstruct.version}</version>
+            </path>
+
+            <path>
+              <groupId>org.projectlombok</groupId>
+              <artifactId>lombok</artifactId>
+              <version>${lombok.version}</version>
+            </path>
+
+            <path>
+              <groupId>org.projectlombok</groupId>
+              <artifactId>lombok-mapstruct-binding</artifactId>
+              <version>${lombok-mapstruct-binding.version}</version>
+            </path>
+
+          </annotationProcessorPaths>
+        </configuration>
+      </plugin>
+
+      <plugin>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-maven-plugin</artifactId>
+      </plugin>
+
+    </plugins>
   </build>
 
   <distributionManagement>
