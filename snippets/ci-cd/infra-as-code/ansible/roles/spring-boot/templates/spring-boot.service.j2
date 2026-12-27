@@ -1,0 +1,15 @@
+[Unit]
+Description=Spring Boot Application - {{ service_name }}
+After=network.target
+
+[Service]
+Type=simple
+User={{ app_user | default(ansible_user) }}
+WorkingDirectory=/opt/{{ service_name }}
+ExecStart=/usr/bin/java -jar /opt/{{ service_name }}/{{ service_name }}.jar
+Restart=always
+RestartSec=10
+SuccessExitStatus=143
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,16 @@
+@Library('infra-as-code@main') _
+
+springBootPipeline(
+    serviceName: 'opportunity-service',
+    sonarProjectKey: 'opportunity-service',
+
+    deployBranch: 'develop',
+
+    gitCredentialsId: 'gitlab-credentials',
+    infraRepositoryUrl: 'https://gitlab.com/devops/infra-as-code.git',
+
+    ansiblePlaybook: 'ansible/deploy.yml',
+    ansibleInventory: 'ansible/inventory/uat',
+
+    healthCheckUrl: 'http://localhost:8080/actuator/health'
+)

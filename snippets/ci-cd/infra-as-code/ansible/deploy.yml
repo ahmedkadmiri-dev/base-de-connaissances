@@ -1,0 +1,15 @@
+
+[Unit]
+Description=Spring Boot Application - {{ service_name }}
+After=network.target
+
+[Service]
+Type=simple
+User={{ ansible_user }}
+WorkingDirectory=/opt/{{ service_name }}
+ExecStart=/usr/bin/java -jar /opt/{{ service_name }}/{{ service_name }}.jar
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,34 @@
+
+---
+- name: Create application directory
+  ansible.builtin.file:
+    path: "/opt/{{ service_name }}"
+    state: directory
+    owner: "{{ app_user | default(ansible_user) }}"
+    group: "{{ app_user | default(ansible_user) }}"
+    mode: '0755'
+
+- name: Copy application JAR
+  ansible.builtin.copy:
+    src: "{{ jar_source }}"
+    dest: "/opt/{{ service_name }}/{{ service_name }}.jar"
+    owner: "{{ app_user | default(ansible_user) }}"
+    group: "{{ app_user | default(ansible_user) }}"
+    mode: '0644'
+  notify: Restart Spring Boot application
+
+- name: Install systemd service
+  ansible.builtin.template:
+    src: spring-boot.service.j2
+    dest: "/etc/systemd/system/{{ service_name }}.service"
+    owner: root
+    group: root
+    mode: '0644'
+  notify: Restart Spring Boot application
+
+- name: Enable and start Spring Boot service
+  ansible.builtin.systemd:
+    name: "{{ service_name }}"
+    daemon_reload: true
+    enabled: true
+    state: started
