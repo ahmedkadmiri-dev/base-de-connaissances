@@ -1,0 +1,174 @@
+
+
+
+<!DOCTYPE html>
+<html id="htmlId">
+<head>
+  <meta http-equiv="Content-Type" content="text/html;charset=UTF-8"> 
+  <title>Coverage Report > OpportunityMapperImpl</title>
+  <style type="text/css">
+    @import "../../css/coverage.css";
+    @import "../../css/idea.min.css";
+  </style>
+  <script type="text/javascript" src="../../js/highlight.min.js"></script>
+  <script type="text/javascript" src="../../js/highlightjs-line-numbers.min.js"></script>
+</head>
+
+<body>
+<div class="content">
+<div class="breadCrumbs">
+Current scope:     <a href="../../index.html">all classes</a>
+    <span class="separator">|</span>
+    <a href="../index.html">com.example.mappers</a>
+</div>
+
+<h1>Coverage Summary for Class: OpportunityMapperImpl (com.example.mappers)</h1>
+
+<table class="coverageStats">
+<tr>
+  <th class="name">Class</th>
+<th class="coverageStat 
+">
+  Class, %
+</th>
+<th class="coverageStat 
+">
+  Method, %
+</th>
+<th class="coverageStat 
+">
+  Branch, %
+</th>
+<th class="coverageStat 
+">
+  Line, %
+</th>
+</tr>
+<tr>
+  <td class="name">OpportunityMapperImpl</td>
+<td class="coverageStat">
+  <span class="percent">
+    100%
+  </span>
+  <span class="absValue">
+    (1/1)
+  </span>
+</td>
+<td class="coverageStat">
+  <span class="percent">
+    100%
+  </span>
+  <span class="absValue">
+    (3/3)
+  </span>
+</td>
+<td class="coverageStat">
+  <span class="percent">
+    66,7%
+  </span>
+  <span class="absValue">
+    (4/6)
+  </span>
+</td>
+<td class="coverageStat">
+  <span class="percent">
+    91,3%
+  </span>
+  <span class="absValue">
+    (21/23)
+  </span>
+</td>
+</tr>
+
+</table>
+
+<br/>
+<br/>
+
+
+<pre>
+<code class="sourceCode" id="sourceCode">&nbsp;package com.example.mappers;
+&nbsp;
+&nbsp;import com.example.entities.Opportunity;
+&nbsp;import com.example.records.OpportunityResponse;
+&nbsp;import com.example.utilities.MappingUtils;
+&nbsp;import java.math.BigDecimal;
+&nbsp;import java.util.ArrayList;
+&nbsp;import java.util.List;
+&nbsp;import javax.annotation.processing.Generated;
+&nbsp;import org.springframework.stereotype.Component;
+&nbsp;
+&nbsp;@Generated(
+&nbsp;    value = &quot;org.mapstruct.ap.MappingProcessor&quot;,
+&nbsp;    date = &quot;2026-12-27T18:34:54+0100&quot;,
+&nbsp;    comments = &quot;version: 1.6.3, compiler: javac, environment: Java 21.0.10 (Oracle Corporation)&quot;
+&nbsp;)
+&nbsp;@Component
+<b class="fc">&nbsp;public class OpportunityMapperImpl implements OpportunityMapper {</b>
+&nbsp;
+&nbsp;    @Override
+&nbsp;    public OpportunityResponse toDto(Opportunity source) {
+<b class="pc">&nbsp;        if ( source == null ) {</b>
+<b class="nc">&nbsp;            return null;</b>
+&nbsp;        }
+&nbsp;
+<b class="fc">&nbsp;        String id = null;</b>
+<b class="fc">&nbsp;        String libelle = null;</b>
+<b class="fc">&nbsp;        String statut = null;</b>
+<b class="fc">&nbsp;        BigDecimal montant = null;</b>
+<b class="fc">&nbsp;        Boolean multibancarise = null;</b>
+<b class="fc">&nbsp;        String email = null;</b>
+&nbsp;
+<b class="fc">&nbsp;        id = MappingUtils.prefixId( source.getId() );</b>
+<b class="fc">&nbsp;        libelle = source.getName();</b>
+<b class="fc">&nbsp;        statut = MappingUtils.toStatut( source.getStageName() );</b>
+<b class="fc">&nbsp;        montant = source.getAmount();</b>
+<b class="fc">&nbsp;        multibancarise = MappingUtils.toBoolean( source.getMultibancarise() );</b>
+<b class="fc">&nbsp;        email = MappingUtils.normalizeEmail( source.getEmail() );</b>
+&nbsp;
+<b class="fc">&nbsp;        OpportunityResponse opportunityResponse = new OpportunityResponse( id, libelle, statut, montant, multibancarise, email );</b>
+&nbsp;
+<b class="fc">&nbsp;        return opportunityResponse;</b>
+&nbsp;    }
+&nbsp;
+&nbsp;    @Override
+&nbsp;    public List&lt;OpportunityResponse&gt; toDtos(List&lt;Opportunity&gt; sources) {
+<b class="pc">&nbsp;        if ( sources == null ) {</b>
+<b class="nc">&nbsp;            return null;</b>
+&nbsp;        }
+&nbsp;
+<b class="fc">&nbsp;        List&lt;OpportunityResponse&gt; list = new ArrayList&lt;OpportunityResponse&gt;( sources.size() );</b>
+<b class="fc">&nbsp;        for ( Opportunity opportunity : sources ) {</b>
+<b class="fc">&nbsp;            list.add( toDto( opportunity ) );</b>
+&nbsp;        }
+&nbsp;
+<b class="fc">&nbsp;        return list;</b>
+&nbsp;    }
+&nbsp;}
+</code>
+</pre>
+</div>
+
+<script type="text/javascript">
+(function() {
+    var msie = false, msie9 = false;
+    /*@cc_on
+      msie = true;
+      @if (@_jscript_version >= 9)
+        msie9 = true;
+      @end
+    @*/
+
+    if (!msie || msie && msie9) {
+      hljs.highlightAll()
+      hljs.initLineNumbersOnLoad();
+    }
+})();
+</script>
+
+<div class="footer">
+    
+    <div style="float:right;">generated on 2026-12-27 18:58</div>
+</div>
+</body>
+</html>

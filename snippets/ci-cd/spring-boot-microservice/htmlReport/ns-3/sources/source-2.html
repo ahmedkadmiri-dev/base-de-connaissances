@@ -1,0 +1,93 @@
+
+
+
+<!DOCTYPE html>
+<html id="htmlId">
+<head>
+  <meta http-equiv="Content-Type" content="text/html;charset=UTF-8"> 
+  <title>Coverage Report > OpportunityMapper</title>
+  <style type="text/css">
+    @import "../../css/coverage.css";
+    @import "../../css/idea.min.css";
+  </style>
+  <script type="text/javascript" src="../../js/highlight.min.js"></script>
+  <script type="text/javascript" src="../../js/highlightjs-line-numbers.min.js"></script>
+</head>
+
+<body>
+<div class="content">
+<div class="breadCrumbs">
+Current scope:     <a href="../../index.html">all classes</a>
+    <span class="separator">|</span>
+    <a href="../index.html">com.example.mappers</a>
+</div>
+
+<h1>Coverage Summary for Class: OpportunityMapper (com.example.mappers)</h1>
+
+<table class="coverageStats">
+<tr>
+  <th class="name">Class</th>
+</tr>
+<tr>
+  <td class="name">OpportunityMapper</td>
+</tr>
+
+</table>
+
+<br/>
+<br/>
+
+
+<pre>
+<code class="sourceCode" id="sourceCode">&nbsp;package com.example.mappers;
+&nbsp;
+&nbsp;import com.example.entities.Opportunity;
+&nbsp;import com.example.records.OpportunityResponse;
+&nbsp;import com.example.utilities.MappingUtils;
+&nbsp;import org.mapstruct.Mapper;
+&nbsp;import org.mapstruct.Mapping;
+&nbsp;import java.util.List;
+&nbsp;
+&nbsp;@Mapper(
+&nbsp;        componentModel = &quot;spring&quot;,
+&nbsp;        uses = MappingUtils.class
+&nbsp;)
+&nbsp;public interface OpportunityMapper {
+&nbsp;
+&nbsp;    @Mapping(target = &quot;id&quot;, source = &quot;id&quot;, qualifiedByName = &quot;prefixId&quot;)
+&nbsp;    @Mapping(target = &quot;libelle&quot;, source = &quot;name&quot;)
+&nbsp;    @Mapping(target = &quot;statut&quot;, source = &quot;stageName&quot;, qualifiedByName = &quot;toStatut&quot;)
+&nbsp;    @Mapping(target = &quot;montant&quot;, source = &quot;amount&quot;)
+&nbsp;    @Mapping(target = &quot;multibancarise&quot;, source = &quot;multibancarise&quot;, qualifiedByName = &quot;toBoolean&quot;)
+&nbsp;    @Mapping(target = &quot;email&quot;, source = &quot;email&quot;, qualifiedByName = &quot;normalizeEmail&quot;)
+&nbsp;    OpportunityResponse toDto(Opportunity source);
+&nbsp;
+&nbsp;    List&lt;OpportunityResponse&gt; toDtos(List&lt;Opportunity&gt; sources);
+&nbsp;}
+</code>
+</pre>
+</div>
+
+<script type="text/javascript">
+(function() {
+    var msie = false, msie9 = false;
+    /*@cc_on
+      msie = true;
+      @if (@_jscript_version >= 9)
+        msie9 = true;
+      @end
+    @*/
+
+    if (!msie || msie && msie9) {
+      hljs.highlightAll()
+      hljs.initLineNumbersOnLoad();
+    }
+})();
+</script>
+
+<div class="footer">
+    
+    <div style="float:right;">generated on 2026-12-27 18:58</div>
+</div>
+</body>
+</html>

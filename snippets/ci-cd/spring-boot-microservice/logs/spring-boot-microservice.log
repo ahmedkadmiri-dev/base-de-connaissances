@@ -1,0 +1,477 @@
+2026-12-27 18:11:57.862 INFO  [main] c.e.c.OpportunityControllerTest - Starting OpportunityControllerTest using Java 21.0.10 with PID 30636 (started by A.KADMIRI in C:\Users\a.kadmiri\Desktop\base-de-connaissances\snippets\ci-cd\spring-boot-microservice)
+2026-12-27 18:11:57.863 INFO  [main] c.e.c.OpportunityControllerTest - No active profile set, falling back to 1 default profile: "default"
+2026-12-27 18:11:59.662 INFO  [main] o.s.b.t.m.w.SpringBootMockServletContext - Initializing Spring TestDispatcherServlet ''
+2026-12-27 18:11:59.662 INFO  [main] o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2026-12-27 18:11:59.666 INFO  [main] o.s.t.w.s.TestDispatcherServlet - Completed initialization in 2 ms
+2026-12-27 18:11:59.700 INFO  [main] c.e.c.OpportunityControllerTest - Started OpportunityControllerTest in 2.386 seconds (process running for 4.356)
+2026-12-27 18:13:53.436 INFO  [main] c.e.c.OpportunityControllerTest - Starting OpportunityControllerTest using Java 21.0.10 with PID 19836 (started by A.KADMIRI in C:\Users\a.kadmiri\Desktop\base-de-connaissances\snippets\ci-cd\spring-boot-microservice)
+2026-12-27 18:13:53.438 INFO  [main] c.e.c.OpportunityControllerTest - No active profile set, falling back to 1 default profile: "default"
+2026-12-27 18:13:55.086 INFO  [main] o.s.b.t.m.w.SpringBootMockServletContext - Initializing Spring TestDispatcherServlet ''
+2026-12-27 18:13:55.086 INFO  [main] o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2026-12-27 18:13:55.089 INFO  [main] o.s.t.w.s.TestDispatcherServlet - Completed initialization in 3 ms
+2026-12-27 18:13:55.119 INFO  [main] c.e.c.OpportunityControllerTest - Started OpportunityControllerTest in 2.154 seconds (process running for 3.885)
+2026-12-27 18:26:01.314 INFO  [main] com.example.ApplicationTests - Starting ApplicationTests using Java 21.0.10 with PID 144 (started by A.KADMIRI in C:\Users\a.kadmiri\Desktop\base-de-connaissances\snippets\ci-cd\spring-boot-microservice)
+2026-12-27 18:26:01.320 INFO  [main] com.example.ApplicationTests - The following 1 profile is active: "test"
+2026-12-27 18:26:01.998 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-27 18:26:02.067 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 57 ms. Found 1 JPA repository interface.
+2026-12-27 18:26:02.702 INFO  [main] org.hibernate.orm.jpa - HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-27 18:26:02.794 INFO  [main] org.hibernate.orm.core - HHH000001: Hibernate ORM core version 7.4.13.Final
+2026-12-27 18:26:03.505 INFO  [main] o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-27 18:26:03.562 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-12-27 18:26:03.903 INFO  [main] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:getbiendb user=SA
+2026-12-27 18:26:03.905 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-12-27 18:26:03.996 INFO  [main] o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:getbiendb]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.4.240
+	Default catalog/schema: GETBIENDB/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-27 18:26:05.065 INFO  [main] org.hibernate.orm.core - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-27 18:26:05.115 INFO  [main] o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-27 18:26:05.243 INFO  [main] o.s.d.j.r.q.QueryEnhancerFactories - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-27 18:26:05.532 WARN  [main] o.s.b.j.a.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-27 18:26:06.514 INFO  [main] com.example.ApplicationTests - Started ApplicationTests in 5.684 seconds (process running for 7.221)
+2026-12-27 18:26:07.347 INFO  [main] o.s.t.c.s.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [com.example.controllers.OpportunityControllerTest]: OpportunityControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-27 18:26:07.432 INFO  [main] o.s.b.t.c.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration com.example.Application for test class com.example.controllers.OpportunityControllerTest
+2026-12-27 18:26:07.434 INFO  [main] o.s.t.c.s.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [com.example.controllers.OpportunityControllerTest]: OpportunityControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-27 18:26:07.447 INFO  [main] o.s.b.t.c.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration com.example.Application for test class com.example.controllers.OpportunityControllerTest
+2026-12-27 18:26:07.487 INFO  [main] c.e.c.OpportunityControllerTest - Starting OpportunityControllerTest using Java 21.0.10 with PID 144 (started by A.KADMIRI in C:\Users\a.kadmiri\Desktop\base-de-connaissances\snippets\ci-cd\spring-boot-microservice)
+2026-12-27 18:26:07.488 INFO  [main] c.e.c.OpportunityControllerTest - No active profile set, falling back to 1 default profile: "default"
+2026-12-27 18:26:08.309 INFO  [main] o.s.b.t.m.w.SpringBootMockServletContext - Initializing Spring TestDispatcherServlet ''
+2026-12-27 18:26:08.310 INFO  [main] o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2026-12-27 18:26:08.313 INFO  [main] o.s.t.w.s.TestDispatcherServlet - Completed initialization in 3 ms
+2026-12-27 18:26:08.344 INFO  [main] c.e.c.OpportunityControllerTest - Started OpportunityControllerTest in 0.891 seconds (process running for 9.052)
+2026-12-27 18:26:09.749 INFO  [SpringApplicationShutdownHook] o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-27 18:26:09.752 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-12-27 18:26:09.755 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-12-27 18:31:06.353 INFO  [main] c.e.c.OpportunityControllerTest - Starting OpportunityControllerTest using Java 21.0.10 with PID 19776 (started by A.KADMIRI in C:\Users\a.kadmiri\Desktop\base-de-connaissances\snippets\ci-cd\spring-boot-microservice)
+2026-12-27 18:31:06.355 INFO  [main] c.e.c.OpportunityControllerTest - No active profile set, falling back to 1 default profile: "default"
+2026-12-27 18:31:07.874 INFO  [main] o.s.b.t.m.w.SpringBootMockServletContext - Initializing Spring TestDispatcherServlet ''
+2026-12-27 18:31:07.874 INFO  [main] o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2026-12-27 18:31:07.876 INFO  [main] o.s.t.w.s.TestDispatcherServlet - Completed initialization in 2 ms
+2026-12-27 18:31:07.900 INFO  [main] c.e.c.OpportunityControllerTest - Started OpportunityControllerTest in 2.036 seconds (process running for 3.867)
+2026-12-27 18:31:08.311 INFO  [main] o.s.t.c.s.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [com.example.ApplicationTests]: ApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-27 18:31:08.322 INFO  [main] o.s.b.t.c.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration com.example.Application for test class com.example.ApplicationTests
+2026-12-27 18:31:08.324 INFO  [main] o.s.t.c.s.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [com.example.ApplicationTests]: ApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-27 18:31:08.325 INFO  [main] o.s.b.t.c.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration com.example.Application for test class com.example.ApplicationTests
+2026-12-27 18:31:08.350 INFO  [main] com.example.ApplicationTests - Starting ApplicationTests using Java 21.0.10 with PID 19776 (started by A.KADMIRI in C:\Users\a.kadmiri\Desktop\base-de-connaissances\snippets\ci-cd\spring-boot-microservice)
+2026-12-27 18:31:08.351 INFO  [main] com.example.ApplicationTests - The following 1 profile is active: "test"
+2026-12-27 18:31:08.583 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-27 18:31:08.654 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 60 ms. Found 1 JPA repository interface.
+2026-12-27 18:31:08.945 INFO  [main] org.hibernate.orm.jpa - HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-27 18:31:09.002 INFO  [main] org.hibernate.orm.core - HHH000001: Hibernate ORM core version 7.4.13.Final
+2026-12-27 18:31:09.280 INFO  [main] o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-27 18:31:09.310 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-12-27 18:31:09.453 INFO  [main] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:getbiendb user=SA
+2026-12-27 18:31:09.454 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-12-27 18:31:09.502 INFO  [main] o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:getbiendb]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.4.240
+	Default catalog/schema: GETBIENDB/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-27 18:31:10.144 INFO  [main] org.hibernate.orm.core - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-27 18:31:10.180 INFO  [main] o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-27 18:31:10.264 INFO  [main] o.s.d.j.r.q.QueryEnhancerFactories - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-27 18:31:10.420 WARN  [main] o.s.b.j.a.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-27 18:31:10.735 INFO  [main] com.example.ApplicationTests - Started ApplicationTests in 2.405 seconds (process running for 6.702)
+2026-12-27 18:31:10.751 INFO  [SpringApplicationShutdownHook] o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-27 18:31:10.754 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-12-27 18:31:10.758 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-12-27 18:32:20.791 INFO  [main] com.example.ApplicationTests - Starting ApplicationTests using Java 21.0.10 with PID 11568 (started by A.KADMIRI in C:\Users\a.kadmiri\Desktop\base-de-connaissances\snippets\ci-cd\spring-boot-microservice)
+2026-12-27 18:32:20.791 INFO  [main] com.example.ApplicationTests - The following 1 profile is active: "test"
+2026-12-27 18:32:21.348 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-27 18:32:21.405 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 51 ms. Found 1 JPA repository interface.
+2026-12-27 18:32:21.762 INFO  [main] org.hibernate.orm.jpa - HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-27 18:32:21.804 INFO  [main] org.hibernate.orm.core - HHH000001: Hibernate ORM core version 7.4.13.Final
+2026-12-27 18:32:22.313 INFO  [main] o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-27 18:32:22.357 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-12-27 18:32:22.500 INFO  [main] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:getbiendb user=SA
+2026-12-27 18:32:22.500 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-12-27 18:32:22.565 INFO  [main] o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:getbiendb]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.4.240
+	Default catalog/schema: GETBIENDB/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-27 18:32:23.200 INFO  [main] org.hibernate.orm.core - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-27 18:32:23.231 INFO  [main] o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-27 18:32:23.305 INFO  [main] o.s.d.j.r.q.QueryEnhancerFactories - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-27 18:32:23.468 WARN  [main] o.s.b.j.a.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-27 18:32:23.893 INFO  [main] com.example.ApplicationTests - Started ApplicationTests in 3.458 seconds (process running for 4.718)
+2026-12-27 18:32:24.357 INFO  [main] o.s.t.c.s.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [com.example.controllers.OpportunityControllerTest]: OpportunityControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-27 18:32:24.439 INFO  [main] o.s.b.t.c.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration com.example.Application for test class com.example.controllers.OpportunityControllerTest
+2026-12-27 18:32:24.443 INFO  [main] o.s.t.c.s.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [com.example.controllers.OpportunityControllerTest]: OpportunityControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-27 18:32:24.456 INFO  [main] o.s.b.t.c.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration com.example.Application for test class com.example.controllers.OpportunityControllerTest
+2026-12-27 18:32:24.503 INFO  [main] c.e.c.OpportunityControllerTest - Starting OpportunityControllerTest using Java 21.0.10 with PID 11568 (started by A.KADMIRI in C:\Users\a.kadmiri\Desktop\base-de-connaissances\snippets\ci-cd\spring-boot-microservice)
+2026-12-27 18:32:24.503 INFO  [main] c.e.c.OpportunityControllerTest - No active profile set, falling back to 1 default profile: "default"
+2026-12-27 18:32:24.970 INFO  [main] o.s.b.t.m.w.SpringBootMockServletContext - Initializing Spring TestDispatcherServlet ''
+2026-12-27 18:32:24.970 INFO  [main] o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2026-12-27 18:32:24.970 INFO  [main] o.s.t.w.s.TestDispatcherServlet - Completed initialization in 0 ms
+2026-12-27 18:32:24.989 INFO  [main] c.e.c.OpportunityControllerTest - Started OpportunityControllerTest in 0.522 seconds (process running for 5.818)
+2026-12-27 18:32:25.631 INFO  [SpringApplicationShutdownHook] o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-27 18:32:25.636 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-12-27 18:32:25.643 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-12-27 18:35:00.309 INFO  [main] com.example.ApplicationTests - Starting ApplicationTests using Java 21.0.10 with PID 31788 (started by A.KADMIRI in C:\Users\a.kadmiri\Desktop\base-de-connaissances\snippets\ci-cd\spring-boot-microservice)
+2026-12-27 18:35:00.309 INFO  [main] com.example.ApplicationTests - The following 1 profile is active: "test"
+2026-12-27 18:35:00.849 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-27 18:35:00.902 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 46 ms. Found 1 JPA repository interface.
+2026-12-27 18:35:01.251 INFO  [main] org.hibernate.orm.jpa - HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-27 18:35:01.314 INFO  [main] org.hibernate.orm.core - HHH000001: Hibernate ORM core version 7.4.13.Final
+2026-12-27 18:35:01.788 INFO  [main] o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-27 18:35:01.814 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-12-27 18:35:01.947 INFO  [main] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:getbiendb user=SA
+2026-12-27 18:35:01.959 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-12-27 18:35:02.002 INFO  [main] o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:getbiendb]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.4.240
+	Default catalog/schema: GETBIENDB/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-27 18:35:02.618 INFO  [main] org.hibernate.orm.core - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-27 18:35:02.651 INFO  [main] o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-27 18:35:02.726 INFO  [main] o.s.d.j.r.q.QueryEnhancerFactories - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-27 18:35:02.875 WARN  [main] o.s.b.j.a.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-27 18:35:03.317 INFO  [main] com.example.ApplicationTests - Started ApplicationTests in 3.373 seconds (process running for 4.695)
+2026-12-27 18:35:03.784 INFO  [main] o.s.t.c.s.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [com.example.controllers.OpportunityControllerTest]: OpportunityControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-27 18:35:03.849 INFO  [main] o.s.b.t.c.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration com.example.Application for test class com.example.controllers.OpportunityControllerTest
+2026-12-27 18:35:03.851 INFO  [main] o.s.t.c.s.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [com.example.controllers.OpportunityControllerTest]: OpportunityControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-27 18:35:03.864 INFO  [main] o.s.b.t.c.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration com.example.Application for test class com.example.controllers.OpportunityControllerTest
+2026-12-27 18:35:03.887 INFO  [main] c.e.c.OpportunityControllerTest - Starting OpportunityControllerTest using Java 21.0.10 with PID 31788 (started by A.KADMIRI in C:\Users\a.kadmiri\Desktop\base-de-connaissances\snippets\ci-cd\spring-boot-microservice)
+2026-12-27 18:35:03.887 INFO  [main] c.e.c.OpportunityControllerTest - No active profile set, falling back to 1 default profile: "default"
+2026-12-27 18:35:04.340 INFO  [main] o.s.b.t.m.w.SpringBootMockServletContext - Initializing Spring TestDispatcherServlet ''
+2026-12-27 18:35:04.340 INFO  [main] o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2026-12-27 18:35:04.343 INFO  [main] o.s.t.w.s.TestDispatcherServlet - Completed initialization in 0 ms
+2026-12-27 18:35:04.362 INFO  [main] c.e.c.OpportunityControllerTest - Started OpportunityControllerTest in 0.493 seconds (process running for 5.739)
+2026-12-27 18:35:04.958 INFO  [SpringApplicationShutdownHook] o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-27 18:35:04.962 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-12-27 18:35:04.965 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-12-27 18:54:47.619 INFO  [main] c.e.r.OpportunityRepositoryTest - Starting OpportunityRepositoryTest using Java 21.0.10 with PID 32100 (started by A.KADMIRI in C:\Users\a.kadmiri\Desktop\base-de-connaissances\snippets\ci-cd\spring-boot-microservice)
+2026-12-27 18:54:47.621 INFO  [main] c.e.r.OpportunityRepositoryTest - The following 1 profile is active: "test"
+2026-12-27 18:54:48.169 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-27 18:54:48.258 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 78 ms. Found 1 JPA repository interface.
+2026-12-27 18:54:49.173 INFO  [main] org.hibernate.orm.jpa - HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-27 18:54:49.307 INFO  [main] org.hibernate.orm.core - HHH000001: Hibernate ORM core version 7.4.13.Final
+2026-12-27 18:54:50.148 INFO  [main] o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-27 18:54:50.219 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-12-27 18:54:50.494 INFO  [main] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:getbiendb user=SA
+2026-12-27 18:54:50.498 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-12-27 18:54:50.629 INFO  [main] o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:getbiendb]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.4.240
+	Default catalog/schema: GETBIENDB/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-27 18:54:52.184 INFO  [main] org.hibernate.orm.core - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-27 18:54:52.258 INFO  [main] o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-27 18:54:52.433 INFO  [main] o.s.d.j.r.q.QueryEnhancerFactories - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-27 18:54:52.682 WARN  [main] o.s.b.j.a.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-27 18:54:53.479 INFO  [main] c.e.r.OpportunityRepositoryTest - Started OpportunityRepositoryTest in 6.256 seconds (process running for 8.177)
+2026-12-27 18:54:54.541 INFO  [SpringApplicationShutdownHook] o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-27 18:54:54.544 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-12-27 18:54:54.549 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-12-27 18:55:43.970 INFO  [main] c.e.c.OpportunityControllerTest - Starting OpportunityControllerTest using Java 21.0.10 with PID 8360 (started by A.KADMIRI in C:\Users\a.kadmiri\Desktop\base-de-connaissances\snippets\ci-cd\spring-boot-microservice)
+2026-12-27 18:55:43.972 INFO  [main] c.e.c.OpportunityControllerTest - No active profile set, falling back to 1 default profile: "default"
+2026-12-27 18:55:45.464 INFO  [main] o.s.b.t.m.w.SpringBootMockServletContext - Initializing Spring TestDispatcherServlet ''
+2026-12-27 18:55:45.464 INFO  [main] o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2026-12-27 18:55:45.466 INFO  [main] o.s.t.w.s.TestDispatcherServlet - Completed initialization in 2 ms
+2026-12-27 18:55:45.495 INFO  [main] c.e.c.OpportunityControllerTest - Started OpportunityControllerTest in 1.983 seconds (process running for 3.736)
+2026-12-27 18:55:45.898 INFO  [main] o.s.t.c.s.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [com.example.repositories.OpportunityRepositoryTest]: OpportunityRepositoryTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-27 18:55:45.911 INFO  [main] o.s.b.t.c.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration com.example.Application for test class com.example.repositories.OpportunityRepositoryTest
+2026-12-27 18:55:45.915 INFO  [main] o.s.t.c.s.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [com.example.repositories.OpportunityRepositoryTest]: OpportunityRepositoryTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-27 18:55:45.916 INFO  [main] o.s.b.t.c.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration com.example.Application for test class com.example.repositories.OpportunityRepositoryTest
+2026-12-27 18:55:45.949 INFO  [main] c.e.r.OpportunityRepositoryTest - Starting OpportunityRepositoryTest using Java 21.0.10 with PID 8360 (started by A.KADMIRI in C:\Users\a.kadmiri\Desktop\base-de-connaissances\snippets\ci-cd\spring-boot-microservice)
+2026-12-27 18:55:45.950 INFO  [main] c.e.r.OpportunityRepositoryTest - The following 1 profile is active: "test"
+2026-12-27 18:55:46.241 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-27 18:55:46.293 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 42 ms. Found 1 JPA repository interface.
+2026-12-27 18:55:46.556 INFO  [main] org.hibernate.orm.jpa - HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-27 18:55:46.611 INFO  [main] org.hibernate.orm.core - HHH000001: Hibernate ORM core version 7.4.13.Final
+2026-12-27 18:55:46.935 INFO  [main] o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-27 18:55:46.971 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-12-27 18:55:47.127 INFO  [main] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:getbiendb user=SA
+2026-12-27 18:55:47.129 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-12-27 18:55:47.187 INFO  [main] o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:getbiendb]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.4.240
+	Default catalog/schema: GETBIENDB/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-27 18:55:47.877 INFO  [main] org.hibernate.orm.core - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-27 18:55:47.913 INFO  [main] o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-27 18:55:48.015 INFO  [main] o.s.d.j.r.q.QueryEnhancerFactories - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-27 18:55:48.196 WARN  [main] o.s.b.j.a.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-27 18:55:48.465 INFO  [main] c.e.r.OpportunityRepositoryTest - Started OpportunityRepositoryTest in 2.544 seconds (process running for 6.707)
+2026-12-27 18:55:48.700 INFO  [main] o.s.t.c.s.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [com.example.ApplicationTests]: ApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-27 18:55:48.711 INFO  [main] o.s.b.t.c.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration com.example.Application for test class com.example.ApplicationTests
+2026-12-27 18:55:48.712 INFO  [main] o.s.t.c.s.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [com.example.ApplicationTests]: ApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-27 18:55:48.713 INFO  [main] o.s.b.t.c.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration com.example.Application for test class com.example.ApplicationTests
+2026-12-27 18:55:48.725 INFO  [SpringApplicationShutdownHook] o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-27 18:55:48.728 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-12-27 18:55:48.731 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-12-27 18:55:53.204 INFO  [main] c.e.c.OpportunityControllerTest - Starting OpportunityControllerTest using Java 21.0.10 with PID 40736 (started by A.KADMIRI in C:\Users\a.kadmiri\Desktop\base-de-connaissances\snippets\ci-cd\spring-boot-microservice)
+2026-12-27 18:55:53.205 INFO  [main] c.e.c.OpportunityControllerTest - No active profile set, falling back to 1 default profile: "default"
+2026-12-27 18:55:54.965 INFO  [main] o.s.b.t.m.w.SpringBootMockServletContext - Initializing Spring TestDispatcherServlet ''
+2026-12-27 18:55:54.965 INFO  [main] o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2026-12-27 18:55:54.967 INFO  [main] o.s.t.w.s.TestDispatcherServlet - Completed initialization in 1 ms
+2026-12-27 18:55:54.993 INFO  [main] c.e.c.OpportunityControllerTest - Started OpportunityControllerTest in 2.319 seconds (process running for 4.308)
+2026-12-27 18:55:55.462 INFO  [main] o.s.t.c.s.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [com.example.repositories.OpportunityRepositoryTest]: OpportunityRepositoryTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-27 18:55:55.479 INFO  [main] o.s.b.t.c.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration com.example.Application for test class com.example.repositories.OpportunityRepositoryTest
+2026-12-27 18:55:55.481 INFO  [main] o.s.t.c.s.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [com.example.repositories.OpportunityRepositoryTest]: OpportunityRepositoryTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-27 18:55:55.483 INFO  [main] o.s.b.t.c.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration com.example.Application for test class com.example.repositories.OpportunityRepositoryTest
+2026-12-27 18:55:55.513 INFO  [main] c.e.r.OpportunityRepositoryTest - Starting OpportunityRepositoryTest using Java 21.0.10 with PID 40736 (started by A.KADMIRI in C:\Users\a.kadmiri\Desktop\base-de-connaissances\snippets\ci-cd\spring-boot-microservice)
+2026-12-27 18:55:55.513 INFO  [main] c.e.r.OpportunityRepositoryTest - The following 1 profile is active: "test"
+2026-12-27 18:55:55.780 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-27 18:55:55.832 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 43 ms. Found 1 JPA repository interface.
+2026-12-27 18:55:56.119 INFO  [main] org.hibernate.orm.jpa - HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-27 18:55:56.181 INFO  [main] org.hibernate.orm.core - HHH000001: Hibernate ORM core version 7.4.13.Final
+2026-12-27 18:55:56.460 INFO  [main] o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-27 18:55:56.489 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-12-27 18:55:56.653 INFO  [main] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:getbiendb user=SA
+2026-12-27 18:55:56.655 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-12-27 18:55:56.725 INFO  [main] o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:getbiendb]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.4.240
+	Default catalog/schema: GETBIENDB/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-27 18:55:57.437 INFO  [main] org.hibernate.orm.core - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-27 18:55:57.471 INFO  [main] o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-27 18:55:57.565 INFO  [main] o.s.d.j.r.q.QueryEnhancerFactories - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-27 18:55:57.702 WARN  [main] o.s.b.j.a.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-27 18:55:57.954 INFO  [main] c.e.r.OpportunityRepositoryTest - Started OpportunityRepositoryTest in 2.466 seconds (process running for 7.269)
+2026-12-27 18:55:58.203 INFO  [main] o.s.t.c.s.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [com.example.ApplicationTests]: ApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-27 18:55:58.216 INFO  [main] o.s.b.t.c.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration com.example.Application for test class com.example.ApplicationTests
+2026-12-27 18:55:58.217 INFO  [main] o.s.t.c.s.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [com.example.ApplicationTests]: ApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-27 18:55:58.218 INFO  [main] o.s.b.t.c.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration com.example.Application for test class com.example.ApplicationTests
+2026-12-27 18:55:58.231 INFO  [SpringApplicationShutdownHook] o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-27 18:55:58.233 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-12-27 18:55:58.236 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-12-27 19:06:37.660 INFO  [main] c.e.c.OpportunityControllerIT - Starting OpportunityControllerIT using Java 21.0.10 with PID 24064 (started by A.KADMIRI in C:\Users\a.kadmiri\Desktop\base-de-connaissances\snippets\ci-cd\spring-boot-microservice)
+2026-12-27 19:06:37.661 INFO  [main] c.e.c.OpportunityControllerIT - The following 1 profile is active: "test"
+2026-12-27 19:06:38.224 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-27 19:06:38.283 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 51 ms. Found 1 JPA repository interface.
+2026-12-27 19:06:38.691 INFO  [main] org.hibernate.orm.jpa - HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-27 19:06:38.742 INFO  [main] org.hibernate.orm.core - HHH000001: Hibernate ORM core version 7.4.13.Final
+2026-12-27 19:06:39.299 INFO  [main] o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-27 19:06:39.329 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-12-27 19:06:39.501 INFO  [main] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:getbiendb user=SA
+2026-12-27 19:06:39.504 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-12-27 19:06:39.587 INFO  [main] o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:getbiendb]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.4.240
+	Default catalog/schema: GETBIENDB/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-27 19:06:40.339 INFO  [main] org.hibernate.orm.core - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-27 19:06:40.376 INFO  [main] o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-27 19:06:40.469 INFO  [main] o.s.d.j.r.q.QueryEnhancerFactories - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-27 19:06:40.648 WARN  [main] o.s.b.j.a.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-27 19:06:41.186 INFO  [main] o.s.b.t.m.w.SpringBootMockServletContext - Initializing Spring TestDispatcherServlet ''
+2026-12-27 19:06:41.186 INFO  [main] o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2026-12-27 19:06:41.188 INFO  [main] o.s.t.w.s.TestDispatcherServlet - Completed initialization in 2 ms
+2026-12-27 19:06:41.221 INFO  [main] c.e.c.OpportunityControllerIT - Started OpportunityControllerIT in 3.974 seconds (process running for 5.693)
+2026-12-27 19:06:41.991 INFO  [SpringApplicationShutdownHook] o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-27 19:06:41.993 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-12-27 19:06:41.995 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-12-27 19:07:57.215 INFO  [main] com.example.ApplicationTests - Starting ApplicationTests using Java 21.0.10 with PID 33188 (started by A.KADMIRI in C:\Users\a.kadmiri\Desktop\base-de-connaissances\snippets\ci-cd\spring-boot-microservice)
+2026-12-27 19:07:57.217 INFO  [main] com.example.ApplicationTests - The following 1 profile is active: "test"
+2026-12-27 19:07:57.767 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-27 19:07:57.827 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 47 ms. Found 1 JPA repository interface.
+2026-12-27 19:07:58.231 INFO  [main] org.hibernate.orm.jpa - HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-27 19:07:58.299 INFO  [main] org.hibernate.orm.core - HHH000001: Hibernate ORM core version 7.4.13.Final
+2026-12-27 19:07:58.847 INFO  [main] o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-27 19:07:58.875 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-12-27 19:07:59.033 INFO  [main] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:getbiendb user=SA
+2026-12-27 19:07:59.033 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-12-27 19:07:59.081 INFO  [main] o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:getbiendb]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.4.240
+	Default catalog/schema: GETBIENDB/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-27 19:07:59.752 INFO  [main] org.hibernate.orm.core - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-27 19:07:59.785 INFO  [main] o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-27 19:07:59.865 INFO  [main] o.s.d.j.r.q.QueryEnhancerFactories - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-27 19:08:00.049 WARN  [main] o.s.b.j.a.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-27 19:08:00.490 INFO  [main] com.example.ApplicationTests - Started ApplicationTests in 3.616 seconds (process running for 4.958)
+2026-12-27 19:08:00.959 INFO  [main] o.s.t.c.s.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [com.example.controllers.OpportunityControllerTest]: OpportunityControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-27 19:08:01.025 INFO  [main] o.s.b.t.c.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration com.example.Application for test class com.example.controllers.OpportunityControllerTest
+2026-12-27 19:08:01.027 INFO  [main] o.s.t.c.s.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [com.example.controllers.OpportunityControllerTest]: OpportunityControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-27 19:08:01.037 INFO  [main] o.s.b.t.c.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration com.example.Application for test class com.example.controllers.OpportunityControllerTest
+2026-12-27 19:08:01.068 INFO  [main] c.e.c.OpportunityControllerTest - Starting OpportunityControllerTest using Java 21.0.10 with PID 33188 (started by A.KADMIRI in C:\Users\a.kadmiri\Desktop\base-de-connaissances\snippets\ci-cd\spring-boot-microservice)
+2026-12-27 19:08:01.068 INFO  [main] c.e.c.OpportunityControllerTest - No active profile set, falling back to 1 default profile: "default"
+2026-12-27 19:08:01.526 INFO  [main] o.s.b.t.m.w.SpringBootMockServletContext - Initializing Spring TestDispatcherServlet ''
+2026-12-27 19:08:01.526 INFO  [main] o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2026-12-27 19:08:01.526 INFO  [main] o.s.t.w.s.TestDispatcherServlet - Completed initialization in 0 ms
+2026-12-27 19:08:01.541 INFO  [main] c.e.c.OpportunityControllerTest - Started OpportunityControllerTest in 0.494 seconds (process running for 6.017)
+2026-12-27 19:08:01.787 INFO  [main] o.s.t.c.s.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [com.example.repositories.OpportunityRepositoryTest]: OpportunityRepositoryTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-27 19:08:01.810 INFO  [main] o.s.b.t.c.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration com.example.Application for test class com.example.repositories.OpportunityRepositoryTest
+2026-12-27 19:08:01.810 INFO  [main] o.s.t.c.s.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [com.example.repositories.OpportunityRepositoryTest]: OpportunityRepositoryTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-27 19:08:01.822 INFO  [main] o.s.b.t.c.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration com.example.Application for test class com.example.repositories.OpportunityRepositoryTest
+2026-12-27 19:08:02.477 INFO  [SpringApplicationShutdownHook] o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-27 19:08:02.478 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-12-27 19:08:02.483 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-12-27 19:08:34.139 INFO  [main] com.example.ApplicationTests - Starting ApplicationTests using Java 21.0.10 with PID 11788 (started by A.KADMIRI in C:\Users\a.kadmiri\Desktop\base-de-connaissances\snippets\ci-cd\spring-boot-microservice)
+2026-12-27 19:08:34.139 INFO  [main] com.example.ApplicationTests - The following 1 profile is active: "test"
+2026-12-27 19:08:34.663 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-27 19:08:34.726 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 53 ms. Found 1 JPA repository interface.
+2026-12-27 19:08:35.073 INFO  [main] org.hibernate.orm.jpa - HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-27 19:08:35.122 INFO  [main] org.hibernate.orm.core - HHH000001: Hibernate ORM core version 7.4.13.Final
+2026-12-27 19:08:35.598 INFO  [main] o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-27 19:08:35.629 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-12-27 19:08:35.799 INFO  [main] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:getbiendb user=SA
+2026-12-27 19:08:35.804 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-12-27 19:08:35.853 INFO  [main] o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:getbiendb]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.4.240
+	Default catalog/schema: GETBIENDB/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-27 19:08:36.488 INFO  [main] org.hibernate.orm.core - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-27 19:08:36.510 INFO  [main] o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-27 19:08:36.587 INFO  [main] o.s.d.j.r.q.QueryEnhancerFactories - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-27 19:08:36.741 WARN  [main] o.s.b.j.a.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-27 19:08:37.188 INFO  [main] com.example.ApplicationTests - Started ApplicationTests in 3.373 seconds (process running for 4.658)
+2026-12-27 19:08:37.597 INFO  [main] o.s.t.c.s.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [com.example.controllers.OpportunityControllerTest]: OpportunityControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-27 19:08:37.671 INFO  [main] o.s.b.t.c.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration com.example.Application for test class com.example.controllers.OpportunityControllerTest
+2026-12-27 19:08:37.673 INFO  [main] o.s.t.c.s.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [com.example.controllers.OpportunityControllerTest]: OpportunityControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-27 19:08:37.681 INFO  [main] o.s.b.t.c.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration com.example.Application for test class com.example.controllers.OpportunityControllerTest
+2026-12-27 19:08:37.702 INFO  [main] c.e.c.OpportunityControllerTest - Starting OpportunityControllerTest using Java 21.0.10 with PID 11788 (started by A.KADMIRI in C:\Users\a.kadmiri\Desktop\base-de-connaissances\snippets\ci-cd\spring-boot-microservice)
+2026-12-27 19:08:37.702 INFO  [main] c.e.c.OpportunityControllerTest - No active profile set, falling back to 1 default profile: "default"
+2026-12-27 19:08:38.185 INFO  [main] o.s.b.t.m.w.SpringBootMockServletContext - Initializing Spring TestDispatcherServlet ''
+2026-12-27 19:08:38.185 INFO  [main] o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2026-12-27 19:08:38.185 INFO  [main] o.s.t.w.s.TestDispatcherServlet - Completed initialization in 0 ms
+2026-12-27 19:08:38.211 INFO  [main] c.e.c.OpportunityControllerTest - Started OpportunityControllerTest in 0.53 seconds (process running for 5.682)
+2026-12-27 19:08:38.470 INFO  [main] o.s.t.c.s.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [com.example.repositories.OpportunityRepositoryTest]: OpportunityRepositoryTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-27 19:08:38.505 INFO  [main] o.s.b.t.c.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration com.example.Application for test class com.example.repositories.OpportunityRepositoryTest
+2026-12-27 19:08:38.509 INFO  [main] o.s.t.c.s.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [com.example.repositories.OpportunityRepositoryTest]: OpportunityRepositoryTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-27 19:08:38.511 INFO  [main] o.s.b.t.c.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration com.example.Application for test class com.example.repositories.OpportunityRepositoryTest
+2026-12-27 19:08:39.204 INFO  [SpringApplicationShutdownHook] o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-27 19:08:39.204 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-12-27 19:08:39.210 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-12-27 19:08:43.104 INFO  [main] c.e.c.OpportunityControllerIT - Starting OpportunityControllerIT using Java 21.0.10 with PID 15216 (started by A.KADMIRI in C:\Users\a.kadmiri\Desktop\base-de-connaissances\snippets\ci-cd\spring-boot-microservice)
+2026-12-27 19:08:43.104 INFO  [main] c.e.c.OpportunityControllerIT - The following 1 profile is active: "test"
+2026-12-27 19:08:43.656 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-27 19:08:43.719 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 54 ms. Found 1 JPA repository interface.
+2026-12-27 19:08:44.087 INFO  [main] org.hibernate.orm.jpa - HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-27 19:08:44.137 INFO  [main] org.hibernate.orm.core - HHH000001: Hibernate ORM core version 7.4.13.Final
+2026-12-27 19:08:44.622 INFO  [main] o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-27 19:08:44.659 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-12-27 19:08:44.833 INFO  [main] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:getbiendb user=SA
+2026-12-27 19:08:44.833 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-12-27 19:08:44.891 INFO  [main] o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:getbiendb]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.4.240
+	Default catalog/schema: GETBIENDB/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-27 19:08:45.540 INFO  [main] org.hibernate.orm.core - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-27 19:08:45.582 INFO  [main] o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-27 19:08:45.681 INFO  [main] o.s.d.j.r.q.QueryEnhancerFactories - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-27 19:08:45.856 WARN  [main] o.s.b.j.a.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-27 19:08:46.379 INFO  [main] o.s.b.t.m.w.SpringBootMockServletContext - Initializing Spring TestDispatcherServlet ''
+2026-12-27 19:08:46.379 INFO  [main] o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2026-12-27 19:08:46.382 INFO  [main] o.s.t.w.s.TestDispatcherServlet - Completed initialization in 3 ms
+2026-12-27 19:08:46.408 INFO  [main] c.e.c.OpportunityControllerIT - Started OpportunityControllerIT in 3.681 seconds (process running for 4.888)
+2026-12-27 19:08:47.281 INFO  [SpringApplicationShutdownHook] o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-27 19:08:47.283 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-12-27 19:08:47.285 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-12-27 19:12:57.388 INFO  [main] c.e.c.OpportunityControllerIT - Starting OpportunityControllerIT using Java 21.0.10 with PID 28904 (started by A.KADMIRI in C:\Users\a.kadmiri\Desktop\base-de-connaissances\snippets\ci-cd\spring-boot-microservice)
+2026-12-27 19:12:57.391 INFO  [main] c.e.c.OpportunityControllerIT - The following 1 profile is active: "test"
+2026-12-27 19:12:57.969 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-27 19:12:58.029 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 51 ms. Found 1 JPA repository interface.
+2026-12-27 19:12:58.400 INFO  [main] org.hibernate.orm.jpa - HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-27 19:12:58.456 INFO  [main] org.hibernate.orm.core - HHH000001: Hibernate ORM core version 7.4.13.Final
+2026-12-27 19:12:59.324 INFO  [main] o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-27 19:12:59.404 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-12-27 19:12:59.746 INFO  [main] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:getbiendb user=SA
+2026-12-27 19:12:59.748 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-12-27 19:12:59.845 INFO  [main] o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:getbiendb]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.4.240
+	Default catalog/schema: GETBIENDB/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-27 19:13:01.348 INFO  [main] org.hibernate.orm.core - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-27 19:13:01.403 INFO  [main] o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-27 19:13:01.524 INFO  [main] o.s.d.j.r.q.QueryEnhancerFactories - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-27 19:13:01.856 WARN  [main] o.s.b.j.a.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-27 19:13:02.654 INFO  [main] o.s.b.t.m.w.SpringBootMockServletContext - Initializing Spring TestDispatcherServlet ''
+2026-12-27 19:13:02.654 INFO  [main] o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2026-12-27 19:13:02.657 INFO  [main] o.s.t.w.s.TestDispatcherServlet - Completed initialization in 3 ms
+2026-12-27 19:13:02.687 INFO  [main] c.e.c.OpportunityControllerIT - Started OpportunityControllerIT in 5.66 seconds (process running for 7.058)
+2026-12-27 19:13:03.936 INFO  [SpringApplicationShutdownHook] o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-27 19:13:03.940 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-12-27 19:13:03.944 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
